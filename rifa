@@ -1,0 +1,21 @@
+//Nombre:Ana Valery Vazquez Cervantes
+//Grupo:2BPGM
+//Materia: implementa software de sistemas informáticos 
+//Docente: Manuel Leobardo Zavala Arriaza
+//Fecha: 13 de Abril
+//Practica #3 - rifa
+#include <iostream>
+using namespace std;
+int main()
+{
+    int rif=0;
+    cout<<"Captura el total de tu compra:";
+    cin>>rif;
+   if (rif>2000){
+       cout<<"¡Felicidades ganas un boleto para una rifa!";
+   }
+   else{
+       cout<<"Sigue participando!!";
+   }
+    return 0;
+}
